@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ali Dirani — DevOps and Platform Engineer (AWS, Terraform, Kubernetes)</title>
+  <meta name="description" content="I build secure, automated AWS platforms, cut cloud bills and run AI agents in production. Fixed-price AWS cost reviews, CI/CD to AWS, Terraform and security hardening.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Ali Dirani — DevOps and Platform Engineer">
+  <meta property="og:description" content="Secure, automated AWS platforms. AWS cost reviews, CI/CD, Terraform, security hardening, AI agents in production.">
+  <meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <a class="name" href="#top">Ali Dirani</a>
+  <nav aria-label="Sections">
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#cases">Case studies</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section id="top">
+  <p class="kicker">DevOps / Platform Engineer · AWS · Terraform · Kubernetes · DevSecOps</p>
+  <h1>Secure, automated AWS platforms that cost less to run.</h1>
+  <p class="lead">I lead DevOps at an AI trading startup: its whole platform is code, its releases are boring, and its AWS bill went down. I help other teams get there, in fixed-price projects.</p>
+  <ul class="results">
+    <li><strong>~$10k a year</strong>cut from one startup's AWS compute bill, with prod kept off Spot</li>
+    <li><strong>7 environments</strong>and about 12 independently released services, all as code</li>
+    <li><strong>0 static AWS keys</strong>in CI: OIDC, images deployed by digest, automatic rollback</li>
+  </ul>
+  <a class="button" href="#contact">Tell me about your setup</a>
+  <a class="button ghost" href="https://github.com/alidirani">See the code</a>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <p class="lead">Fixed price, written plan first, every change as a pull request, a handover document at the end.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>AWS cost review</h3>
+      <p>A report with every saving priced in $/month, then the quick wins done.</p>
+      <ul>
+        <li>Idle and oversized resources, NAT and data-transfer traps, log retention</li>
+        <li>Graviton, Spot and Savings Plan candidates</li>
+      </ul>
+      <p class="price">From $450 · about 1 week</p>
+    </article>
+    <article class="card">
+      <h3>CI/CD to AWS</h3>
+      <p>GitHub Actions to ECS or EKS: build, scan, deploy by digest, verify, roll back on failure.</p>
+      <ul>
+        <li>OIDC, no AWS keys in CI</li>
+        <li>Staging on merge, prod on a tag</li>
+      </ul>
+      <p class="price">From $600 per service</p>
+    </article>
+    <article class="card">
+      <h3>Security hardening audit</h3>
+      <p>IAM and OIDC, secrets, network, logging and your GitHub organisation, with fixes ranked by risk.</p>
+      <ul>
+        <li>GuardDuty, CloudTrail and WAF set up</li>
+        <li>Scanners in CI, branch rules, signed commits</li>
+      </ul>
+      <p class="price">From $750</p>
+    </article>
+    <article class="card">
+      <h3>Terraform for your AWS</h3>
+      <p>Codify an account you built by hand, or start a new one properly: modules, remote state, tests, CI.</p>
+      <p class="price">Fixed price after a short review</p>
+    </article>
+    <article class="card">
+      <h3>Kubernetes, GitOps and monitoring</h3>
+      <p>EKS with Karpenter and Argo CD; monitoring and alerts that page for outages, not for noise (Datadog, Prometheus, Grafana).</p>
+      <p class="price">Fixed price or monthly</p>
+    </article>
+    <article class="card">
+      <h3>AI agents in production</h3>
+      <p>Run an ops agent or an LLM app on your infrastructure with guardrails in code and in the platform, not only in the prompt.</p>
+      <p class="price">Fixed price after a short review</p>
+    </article>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Open-source work</h2>
+  <p class="lead">Generic, tested versions of tooling I've built or run in production. Every repository has CI with tests and linters.</p>
+  <div class="grid">
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/aws-cost-audit">aws-cost-audit</a></h3>
+      <p>A read-only scan that finds AWS waste and prices each finding in $/month. Comes with a sample report.</p>
+      <p class="tags">Python · boto3 · moto · least-privilege IAM</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/ecs-deploy-pipeline">ecs-deploy-pipeline</a></h3>
+      <p>Reusable GitHub Actions: build, blocking image scan, deploy by digest, check what's actually running, roll back automatically.</p>
+      <p class="tags">GitHub Actions · ECS · OIDC · Trivy</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/terraform-aws-ecs-platform">terraform-aws-ecs-platform</a></h3>
+      <p>VPC, load balancer and ECS on EC2 and Fargate with Graviton and Spot, and OIDC deploy roles for GitHub.</p>
+      <p class="tags">Terraform · terraform test · TFLint · Trivy</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/eks-gitops-platform">eks-gitops-platform</a></h3>
+      <p>EKS run through Git: Karpenter, Istio, External Secrets, Argo CD, NATS, Prometheus and Loki. A merge is a deploy.</p>
+      <p class="tags">EKS · Argo CD · Kustomize · Terraform</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/secure-ai-agent-ops">secure-ai-agent-ops</a></h3>
+      <p>Running an AI ops agent without handing it the keys: a GitHub gateway, rulesets, read-only IAM and a threat model.</p>
+      <p class="tags">Python · GitHub Apps · IAM · systemd</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/security-scan-box">security-scan-box</a></h3>
+      <p>Weekly attack-surface, TLS and OWASP ZAP scans from a hardened box. Only value-free summaries leave it.</p>
+      <p class="tags">Shell · Docker · OWASP ZAP · S3 + KMS</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/cloudwatch-alerter">cloudwatch-alerter</a></h3>
+      <p>A Go service that turns CloudWatch metrics and HTTP probes into grouped Slack and email alerts.</p>
+      <p class="tags">Go · CloudWatch · Slack · SES</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/alidirani/terraform-datadog-aws-monitors">terraform-datadog-aws-monitors</a></h3>
+      <p>Tuned Datadog monitors, synthetics and security alerts for AWS, as Terraform, with a runbook for every alert.</p>
+      <p class="tags">Datadog · Terraform · GuardDuty</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://octoplusapp.com">OctoPlus</a></h3>
+      <p>My own SaaS, shipped end to end: FastAPI, PostgreSQL and Next.js, encryption at rest, release on tag, tested backups.</p>
+      <p class="tags">Product · founder and engineer</p>
+    </article>
+  </div>
+</section>
+
+<section id="cases">
+  <h2>Case studies</h2>
+  <p class="lead">From my current role at an AI trading startup, without the company's name or data.</p>
+
+  <article class="case">
+    <h3>About $10k a year off the AWS compute bill</h3>
+    <dl>
+      <dt>Situation</dt><dd>A growing platform of about 12 services on ECS, in seven environments, all running on x86 on-demand instances.</dd>
+      <dt>What I did</dt><dd>Moved every service to Graviton (arm64) images. Put non-production on Spot, which cut each host's cost by 61%. Right-sized the production fleet from 6 hosts to 4. Kept production on on-demand on purpose: an interrupted trading service costs more than the saving.</dd>
+      <dt>Result</dt><dd>About $9–10k a year saved, with no change users could see.</dd>
+    </dl>
+  </article>
+
+  <article class="case">
+    <h3>Release pipelines that are boring on purpose</h3>
+    <dl>
+      <dt>Goal</dt><dd>Release about 12 services independently, without AWS keys in CI and without trusting a green tick that doesn't prove the new version is running.</dd>
+      <dt>What I did</dt><dd>GitHub Actions with OIDC instead of keys. Merging to main deploys staging; a release tag deploys production. Images are scanned before they can be pushed, deployed by digest, checked against what's actually running, and rolled back automatically.</dd>
+      <dt>Result</dt><dd>No static AWS keys in CI, every service released on its own, and a failed deploy that rolls itself back instead of looking green.</dd>
+    </dl>
+  </article>
+
+  <article class="case">
+    <h3>A security scanning platform, and a tighter GitHub organisation</h3>
+    <dl>
+      <dt>Goal</dt><dd>A regular, safe view of what the platform exposes to the internet, and code that can't reach production without review.</dd>
+      <dt>What I did</dt><dd>A scanning box that runs weekly: attack-surface changes, TLS checks, and OWASP ZAP on staging (active) and production (passive), with only value-free summaries leaving the box. GuardDuty and CloudTrail. Security checks on every mobile build. In GitHub: signed commits, branch rulesets, required reviews and pull-request gates.</dd>
+      <dt>Result</dt><dd>A weekly diff of what changed in the exposure, findings tracked as tickets, and changes that can't reach production without review.</dd>
+    </dl>
+  </article>
+
+  <article class="case">
+    <h3>An AI ops agent that can't break production</h3>
+    <dl>
+      <dt>Goal</dt><dd>An AI agent in Slack that triages alerts and scan results and proposes fixes, without the power to change production.</dd>
+      <dt>What I did</dt><dd>Connected it to Slack, GitHub, the ticket tracker, the docs and Datadog. It reaches GitHub only through a gateway that allows one repository list and one branch prefix, and binds each write to a reviewed hash. An organisation ruleset enforces the same branch limit, and its AWS access is read-only by policy.</dd>
+      <dt>Result</dt><dd>Alerts arrive with a first analysis attached, and every change the agent suggests reaches a person as a draft pull request.</dd>
+    </dl>
+  </article>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I'm a DevOps engineer based in Beirut, working remotely (UTC+2, overlapping with Europe and US East mornings). I have a master's in computer and communication engineering from the Lebanese University and about three years of DevOps work.</p>
+  <ul class="timeline">
+    <li><strong>DevOps Engineer, Team Lead</strong> · AI trading startup <span>· 2026 – now</span></li>
+    <li><strong>DevOps Consultant</strong> (part-time) · the same startup <span>· 2025 – 2026</span></li>
+    <li><strong>DevOps Engineer</strong> · Anghami (music streaming) <span>· 2025 – 2026</span></li>
+    <li><strong>DevOps Engineer</strong> · White Stork <span>· 2024 – 2025</span></li>
+  </ul>
+  <p>AWS Certified SysOps Administrator – Associate · AWS Certified Cloud Practitioner</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="lead">Tell me what you run and what hurts. I'll reply with how I'd approach it and a fixed price.</p>
+  <a class="button" href="mailto:alialdiranieng@gmail.com">Email me</a>
+  <a class="button ghost" href="https://www.linkedin.com/in/ali-dirani98">LinkedIn</a>
+  <a class="button ghost" href="https://github.com/alidirani">GitHub</a>
+</section>
+
+</main>
+
+<footer>
+  <p>Ali Dirani · Beirut, Lebanon · This site is static HTML and CSS, with no tracking and no JavaScript. <a href="https://github.com/alidirani/alidirani.github.io">Source</a></p>
+</footer>
+</body>
+</html>
